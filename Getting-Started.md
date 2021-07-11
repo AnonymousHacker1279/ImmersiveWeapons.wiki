@@ -19,3 +19,11 @@ By default, Forge will create its own Minecraft Launcher profile, and use the `m
 ## Launch the modded instance
 
 Before clicking the Play button in your Minecraft Launcher, make sure you select the modded profile you made. Otherwise it'll launch the normal, Vanilla Minecraft instance instead of the modded one. 
+
+## For those that are using v1.2.0+ on 1.16.4/1.16.5...
+These builds have been compiled using Java 16. The reason behind this is because Minecraft 1.17+ will require Java 16. This means you need to install the Java 16 JRE/JDK, and not any earlier versions. If you load the mod and receive an error along the lines of "Immersive Weapons has class loading errors" with "java.lang.UnsupportedClassVersionError", chances are that you're not using Java 16. In addition to having Java 16, you also need to set two JVM arguments (copy-paste into the box directly under where you set your Java executable in the profile editor):
+```
+--add-exports=java.base/sun.security.util=ALL-UNNAMED
+--add-opens=java.base/java.util.jar=ALL-UNNAMED
+```
+These newer versions are not compatible with 1.16.4. v1.2.0 will technically launch with 1.16.4, but you'll get errors regardless of your Java version, because Forge won't work on Java 16. You need Forge 36.1.4+ (which is 1.16.5) to launch with Java 16. 99% of your 1.16.4 mods will work on 1.16.5.
