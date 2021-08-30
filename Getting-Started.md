@@ -26,8 +26,9 @@ Minecraft 1.17 uses Java 16 by default. As such, any release of Immersive Weapon
 If you are still playing on a pre-1.17.1 version, you can use any Java version from 8-16 (if you're using Java 16, see [Addendum 2](https://github.com/AnonymousHacker1279/ImmersiveWeapons/wiki/Getting-Started/#addendum-2)). 
 
 ## Addendum 2
-### This is important if you are playing an Immersive Weapons version between v1.2.x and v1.3.x, or planning to use Java 16.
-### Otherwise, it is unimportant information. If your use case is from using versions v1.2.x-v1.3.x, you need to update instead.
+**This is important if you are playing an Immersive Weapons version between v1.2.x and v1.3.x, or planning to use Java 16.**  
+**Otherwise, it is unimportant information. If your use case is from using versions v1.2.x-v1.3.x, you need to update instead.**  
+
 Builds v1.2.x-v1.3.x were built with Java 16. This means you need to install the Java 16 JRE/JDK, and not any earlier versions. If you load the mod and receive an error along the lines of "Immersive Weapons has class loading errors" with "java.lang.UnsupportedClassVersionError", chances are that you're not using Java 16. In addition to having Java 16, you also need to set two JVM arguments (copy-paste into the box directly under where you set your Java executable in the profile editor):
 ```
 --add-exports=java.base/sun.security.util=ALL-UNNAMED
