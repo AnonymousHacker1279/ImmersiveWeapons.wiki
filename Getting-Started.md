@@ -18,15 +18,19 @@ By default, Forge will create its own Minecraft Launcher profile, and use the `m
 
 ## Launch the modded instance
 
-Before clicking the Play button in your Minecraft Launcher, make sure you select the modded profile you made. Otherwise it'll launch the normal, Vanilla Minecraft instance instead of the modded one. 
+Before clicking the Play button in your Minecraft Launcher, make sure you select the modded profile you made. Otherwise, it'll launch the normal, Vanilla Minecraft instance instead of the modded one. 
 
 ## Addendum 1
-Minecraft 1.17 uses Java 16 by default. As such, any release of Immersive Weapons for 1.17+ will be using Java 16. If you are playing on 1.17.1 (which you should, see the [support table](https://github.com/AnonymousHacker1279/ImmersiveWeapons#version-support)), you will need to have Java 16 installed. 
+Minecraft 1.15/1.16 uses Java 8 (though theoretically 8-15 should work).
 
-If you are still playing on a pre-1.17.1 version, you can use any Java version from 8-16 (if you're using Java 16, see [Addendum 2](https://github.com/AnonymousHacker1279/ImmersiveWeapons/wiki/Getting-Started/#addendum-2)). 
+Minecraft 1.17 uses Java 16.
+
+Minecraft 1.18+ uses Java 17.
+
+While the correct version should be bundled with your launcher, if you need to use your own installation, you MUST match the version.
 
 ## Addendum 2
-**This is important if you are playing an Immersive Weapons version between v1.2.x and v1.3.x, or planning to use Java 16.**  
+**This is important if you are playing an Immersive Weapons version between v1.2.x and v1.3.x or planning to use Java 16.**  
 **Otherwise, it is unimportant information. If your use case is from using versions v1.2.x-v1.3.x, you need to update instead.**  
 
 Builds v1.2.x-v1.3.x were built with Java 16. This means you need to install the Java 16 JRE/JDK, and not any earlier versions. If you load the mod and receive an error along the lines of "Immersive Weapons has class loading errors" with "java.lang.UnsupportedClassVersionError", chances are that you're not using Java 16. In addition to having Java 16, you also need to set two JVM arguments (copy-paste into the box directly under where you set your Java executable in the profile editor):
